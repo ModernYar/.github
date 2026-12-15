@@ -89,13 +89,15 @@ Rather than shipping brittle prototypes, we focus on **end-to-end engineering qu
   <a href="https://github.com/Arbabpouri" target="_blank" title="MohammadMahdi Arbabpouri (@Arbabpouri)">
     <img width="280" src="https://github.com/ModernYar/.github/blob/output/team-arbabpouri.svg?raw=true" alt="MohammadMahdi Arbabpouri" />
   </a>
-  &nbsp;
-  <a href="https://github.com/CodeWizard-Amir" target="_blank" title="Amirsajjad (@CodeWizard-Amir)">
-    <img width="280" src="https://github.com/ModernYar/.github/blob/output/team-codewizard-amir.svg?raw=true" alt="Amirsajjad" />
-  </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://github.com/M-A-Felegari" target="_blank" title="M.A.Felegari (@M-A-Felegari)">
     <img width="280" src="https://github.com/ModernYar/.github/blob/output/team-m-a-felegari.svg?raw=true" alt="M.A.Felegari" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/CodeWizard-Amir" target="_blank" title="Amirsajjad (@CodeWizard-Amir)">
+    <img width="280" src="https://github.com/ModernYar/.github/blob/output/team-codewizard-amir.svg?raw=true" alt="Amirsajjad" />
   </a>
 </p>
 
