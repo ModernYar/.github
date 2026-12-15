@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 115" fill="none">
+  <defs>
+    <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="35%" stop-color="#0e7490"/>
+      <stop offset="70%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#081220"/>
+    </linearGradient>
+    <linearGradient id="ftrWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <style>
+      .ftxt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Back Wave -->
+  <path d="M0 115 L0 42 Q220 8 440 38 T880 24 L880 115 Z" fill="url(#ftrWave2)" opacity="0.35">
+    <animate attributeName="d" dur="13s" repeatCount="indefinite"
+      values="M0 115 L0 42 Q220 8 440 38 T880 24 L880 115 Z;
+              M0 115 L0 26 Q220 52 440 22 T880 42 L880 115 Z;
+              M0 115 L0 42 Q220 8 440 38 T880 24 L880 115 Z" />
+  </path>
+
+  <!-- Front Wave -->
+  <path d="M0 115 L0 36 Q220 14 440 42 T880 28 L880 115 Z" fill="url(#ftrGrad)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 115 L0 36 Q220 14 440 42 T880 28 L880 115 Z;
+              M0 115 L0 26 Q220 48 440 26 T880 40 L880 115 Z;
+              M0 115 L0 36 Q220 14 440 42 T880 28 L880 115 Z" />
+  </path>
+
+  <text x="440" y="84" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="600" letter-spacing="0.6" class="ftxt">ModernYar • Built with Precision ⭐</text>
+</svg>

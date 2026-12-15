@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081220,35:0f172a,70:0e7490,100:2dd4bf&height=215&section=header&text=ModernYar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%26%20Digital%20Solutions%20Organization&descAlignY=62&descSize=15" alt="ModernYar Header" />
+<img width="100%" src="./assets/header.svg" alt="ModernYar Header" />
 
 <!-- Animated Greeting -->
 <h2>
@@ -130,6 +130,6 @@ Rather than shipping brittle prototypes, we focus on **end-to-end engineering qu
 <br/>
 
 <!-- Animated Footer Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,40:0e7490,75:0f172a,100:081220&height=115&section=footer&text=ModernYar%20%E2%80%A2%20Built%20with%20Precision%20%E2%AD%90&fontSize=18&fontColor=ffffff&fontAlignY=72" alt="ModernYar Footer" />
+<img width="100%" src="./assets/footer.svg" alt="ModernYar Footer" />
 
 </div>
