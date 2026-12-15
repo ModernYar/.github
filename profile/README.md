@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081220,35:0f172a,70:0e7490,100:2dd4bf&height=215&section=header&text=ModernYar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Software%20Engineering%20Collective%20%E2%80%A2%20Backend%2C%20Web%20%26%20AI%20Automation&descAlignY=62&descSize=15" alt="ModernYar Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081220,35:0f172a,70:0e7490,100:2dd4bf&height=215&section=header&text=ModernYar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%26%20Digital%20Solutions%20Organization&descAlignY=62&descSize=15" alt="ModernYar Header" />
 
 <!-- Animated Greeting -->
 <h2>
@@ -12,7 +12,7 @@
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/ModernYar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=2DD4BF&center=true&vCenter=true&multiline=false&width=780&height=45&lines=ModernYar+%E2%80%94+Your+Superior+%26+Up-to-Date+Tech+Companion;Backend+Architecture+%7C+Python%2C+FastAPI%2C+Django+%26+.NET;Full-Stack+Web+%7C+React%2C+Next.js%2C+TypeScript+%26+Laravel;Telegram+Bot+Ecosystems%2C+Redis+Pipelines+%26+AI+Tooling" alt="ModernYar Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=2DD4BF&center=true&vCenter=true&multiline=false&width=780&height=45&lines=ModernYar+%E2%80%94+Your+Superior+%26+Up-to-Date+Tech+Companion;Engineering+Scalable+Systems%2C+Web+Platforms+%26+Automation;Combining+Clean+Architecture%2C+Speed+%26+Reliability;Delivering+Modern+Digital+Products+%26+AI-Powered+Solutions" alt="ModernYar Typing SVG" />
 </a>
 
 <br/>
@@ -35,57 +35,37 @@
 ## <img src="./assets/stickers/technologist.png" width="34" align="absmiddle" alt="About ModernYar" /> About ModernYar
 
 <div align="center">
-  <img width="100%" src="./assets/hero-showcase.svg" alt="ModernYar Engineering Collective Showcase" />
+  <img width="100%" src="./assets/hero-showcase.svg" alt="ModernYar Engineering Organization Showcase" />
 </div>
 
 <br/>
 
 > ⚡️ **مدرن یار، یار برتر و بروز تو** — *ModernYar, your superior and up-to-date companion.*
 
-**ModernYar** is a creative software engineering collective focused on building **modern, reliable, and high-performance** software systems — uniting clean backend architecture, responsive full-stack web experiences, asynchronous bot ecosystems, and AI-powered tooling.
+**ModernYar** is a software engineering and digital solutions organization dedicated to designing, building, and operating **modern, reliable, and high-performance** software products. Founded in **2025**, our organization brings together specialized engineers across backend systems, full-stack web platforms, `.NET` enterprise solutions, asynchronous automation, and AI-powered tooling.
 
-- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Bots" /> **High-Throughput Automation & Bots** — Asynchronous Telethon architectures, Redis multi-step state engines, channel-backed media caching, and SQLAlchemy + Alembic migrations
-- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Backend" /> **Scalable Backend & APIs** — Production-ready services engineered with Python (`Django`, `FastAPI`, `Flask`), `.NET` (`C#`, `ASP.NET`), and `PHP` (`Laravel`)
-- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Frontend" /> **Modern Web & Full-Stack Apps** — Clean, type-safe interfaces built with `React`, `Next.js`, `TypeScript`, and `Tailwind CSS`
-- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="AI" /> **AI Assistants & Tooling** — Conversational AI bots, multi-tool AI toolboxes, and agentic engineering workflows
-
-<br/>
-
-```python
-class ModernYar:
-    motto = "⚡️ مدرن یار، یار برتر و بروز تو ⚡️"
-
-    def __init__(self):
-        self.organization = "ModernYar"
-        self.location = "Iran 🇮🇷"
-        self.engineering_pillars = {
-            "backend": ["Python", "Django", "FastAPI", "Flask", ".NET", "Laravel"],
-            "frontend": ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-            "automation": ["Telethon", "Async Pipelines", "Redis", "SQLAlchemy"],
-            "ai_tooling": ["AI Chatbots", "Toolboxes", "Claude", "Gemini", "Codex"],
-        }
-        self.principles = ("Clean Architecture", "High Performance", "Reliability", "Innovation")
-
-    def mission(self) -> str:
-        return "Delivering modern software solutions with elegance, speed, and precision."
-```
+Rather than shipping brittle prototypes, we focus on **end-to-end engineering quality** — taking ideas from system design and data modeling all the way through resilient deployment, caching optimization, and intuitive user experiences.
 
 <img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-## <img src="./assets/stickers/rocket.png" width="32" align="absmiddle" alt="Tech Stack" /> Tech Stack & Ecosystem
+## <img src="./assets/stickers/rocket.png" width="32" align="absmiddle" alt="Solutions & Capabilities" /> Solutions & Capabilities
 
-<div align="center">
-
-| Domain | Technologies |
+| Solution Area | What ModernYar Delivers |
 | :--- | :--- |
-| **Languages** | <img src="./assets/skills/languages.svg" alt="Python, TypeScript, JavaScript, C#, PHP, HTML, CSS" /> |
-| **Backend & Frameworks** | <img src="./assets/skills/backend.svg" alt="Django, FastAPI, Flask, .NET, Laravel, Node.js" /> |
-| **Frontend & UI** | <img src="./assets/skills/frontend.svg" alt="React, Next.js, Tailwind CSS, Vite, Bootstrap" /> |
-| **Databases & Caching** | <img src="./assets/skills/databases.svg" alt="PostgreSQL, MySQL, SQLite, Redis, MongoDB" /> |
-| **DevOps & Workflow** | <img src="./assets/skills/devops.svg" alt="Docker, Git, GitHub Actions, Linux, Nginx, Postman" /> |
-| **AI & Agentic Tools** | <img src="./assets/skills/ai.svg" alt="Claude, Antigravity, Gemini, Codex" /> |
+| **Automation & Bot Ecosystems** | High-throughput Telegram bots and asynchronous service pipelines featuring multi-step state management, channel-backed media caching, forced-membership workflows, and full administrative control panels. |
+| **Backend & API Platforms** | Resilient, scalable server-side systems and RESTful APIs built with clean separation of concerns, reliable database migrations, and performance-focused caching layers. |
+| **Web Platforms & Digital Products** | Responsive, modern full-stack web applications engineered for clarity, speed, type safety, and seamless interaction across desktop and mobile experiences. |
+| **AI Assistants & Smart Tooling** | Conversational AI bots, multi-tool AI toolboxes, and intelligent automation workflows that turn modern AI capabilities into practical, dependable products. |
 
-</div>
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
+
+## <img src="./assets/stickers/sparkles.png" width="28" align="absmiddle" alt="Vision & Culture" /> Vision, Mission & Engineering Standards
+
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Vision" /> **Our Vision** — To be a trusted, forward-thinking technology companion that delivers modern software with **elegance, speed, and measurable reliability**.
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Mission" /> **Our Mission** — Transforming complex technical requirements into clean, maintainable, and production-ready products through disciplined engineering and continuous innovation.
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Architecture" /> **Architecture by Design** — Modular codebases, explicit contracts, and clean data models built to evolve smoothly as products grow.
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Performance" /> **Reliability & Speed** — Asynchronous concurrency, smart caching, and careful resource management engineered from day one.
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Collaboration" /> **Cross-Disciplinary Teamwork** — Unified collaboration across backend, web, `.NET`, and automation engineers to ship cohesive systems.
 
 <img src="./assets/divider.svg" width="100%" alt="Divider" />
 
@@ -127,7 +107,7 @@ class ModernYar:
 
 <div align="center">
 
-<p>Have an idea, collaboration, or engineering project in mind? Reach out to our team!</p>
+<p>Interested in collaborating, building a product, or learning more about our work? Get in touch with our team.</p>
 
 <p align="center">
   <a href="https://t.me/ModernYar" target="_blank" title="Telegram Channel (@ModernYar)">
