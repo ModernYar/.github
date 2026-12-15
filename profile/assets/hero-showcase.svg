@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 240" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="880" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07101e"/>
+      <stop offset="55%" stop-color="#0b172a"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="880" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="55%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="topSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67e8f9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e3a5f" opacity="0.45"/>
+    </pattern>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif; }
+      .mono { font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .pulseRing { transform-origin: 126px 96px; animation: ringPulse 4s ease-in-out infinite; }
+      .floatBot { transform-origin: 126px 96px; animation: botFloat 4s ease-in-out infinite; }
+      .liveDot { animation: dotBlink 2.2s ease-in-out infinite; }
+      .sweep { animation: sweepMove 5s linear infinite; }
+      @keyframes ringPulse {
+        0%, 100% { transform: scale(0.96); opacity: 0.25; }
+        50% { transform: scale(1.06); opacity: 0.55; }
+      }
+      @keyframes botFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes dotBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes sweepMove {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(920px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="878" height="238" rx="18" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="238" rx="18" fill="url(#dotGrid)"/>
+  <clipPath id="cardClip"><rect x="1" y="1" width="878" height="238" rx="18"/></clipPath>
+  <g clip-path="url(#cardClip)">
+    <rect class="sweep" x="0" y="0" width="220" height="2.5" fill="url(#topSweep)"/>
+    <circle cx="126" cy="96" r="110" fill="#06b6d4" opacity="0.06"/>
+    <circle cx="760" cy="210" r="130" fill="#3b82f6" opacity="0.06"/>
+  </g>
+
+  <!-- Left Brand Emblem -->
+  <circle class="pulseRing" cx="126" cy="96" r="58" stroke="#2dd4bf" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+  <circle cx="126" cy="96" r="46" stroke="#1e3a5f" stroke-width="1.2" fill="#091424" opacity="0.9"/>
+
+  <!-- ModernYar Vector Logo -->
+  <g transform="translate(86, 56)">
+    <g class="floatBot" filter="url(#glowSoft)">
+    <!-- Top antenna -->
+    <line x1="40" y1="9" x2="40" y2="19" stroke="url(#logoGrad)" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="40" cy="6.5" r="3.8" fill="none" stroke="url(#logoGrad)" stroke-width="2.6"/>
+    <!-- Left & right nodes -->
+    <line x1="11" y1="39" x2="18" y2="39" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="7.5" cy="39" r="3.3" fill="none" stroke="url(#logoGrad)" stroke-width="2.4"/>
+    <line x1="62" y1="39" x2="69" y2="39" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="72.5" cy="39" r="3.3" fill="none" stroke="url(#logoGrad)" stroke-width="2.4"/>
+    <!-- Rounded head -->
+    <rect x="18" y="20" width="44" height="36" rx="14" fill="#081220" stroke="url(#logoGrad)" stroke-width="4"/>
+    <!-- Visor bar -->
+    <line x1="34" y1="30" x2="57" y2="30" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Eyes -->
+    <circle cx="31" cy="42" r="3.4" fill="#2dd4bf"/>
+    <circle cx="49" cy="42" r="3.4" fill="#38bdf8"/>
+    <!-- Pen-nib bottom -->
+    <path d="M32 56 L48 56 L48 64 L40 72 L32 64 Z" fill="#081220" stroke="url(#logoGrad)" stroke-width="3.4" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <text x="126" y="168" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" letter-spacing="4" class="sans">MODERN YAR</text>
+  <rect x="52" y="182" width="148" height="24" rx="12" fill="#0d2238" stroke="#164e63" stroke-width="1"/>
+  <circle class="liveDot" cx="68" cy="194" r="3.8" fill="#2dd4bf"/>
+  <text x="133" y="198" text-anchor="middle" fill="#67e8f9" font-size="10.5" font-weight="600" class="mono">SYSTEMS ONLINE</text>
+
+  <!-- Vertical separator -->
+  <line x1="252" y1="26" x2="252" y2="214" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Right Content -->
+  <text x="278" y="42" fill="#2dd4bf" font-size="11.5" font-weight="600" class="mono">// modernyar.collective :: architecture &amp; engineering</text>
+  <text x="278" y="68" fill="#f8fafc" font-size="19" font-weight="700" class="sans">Modern, Reliable &amp; High-Performance Software</text>
+
+  <!-- 2x2 Pillar Cards -->
+  <!-- Pillar 1 -->
+  <rect x="278" y="86" width="280" height="60" rx="10" fill="#0d1b2e" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="278" y="86" width="4" height="60" rx="2" fill="#2dd4bf"/>
+  <text x="294" y="109" fill="#e2e8f0" font-size="13" font-weight="700" class="sans">Backend &amp; API Systems</text>
+  <text x="294" y="130" fill="#94a3b8" font-size="11" class="sans">Python • FastAPI • Django • .NET • Laravel</text>
+
+  <!-- Pillar 2 -->
+  <rect x="574" y="86" width="280" height="60" rx="10" fill="#0d1b2e" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="574" y="86" width="4" height="60" rx="2" fill="#06b6d4"/>
+  <text x="590" y="109" fill="#e2e8f0" font-size="13" font-weight="700" class="sans">Bots &amp; Async Automation</text>
+  <text x="590" y="130" fill="#94a3b8" font-size="11" class="sans">Telethon • Redis • SQLAlchemy • Pipelines</text>
+
+  <!-- Pillar 3 -->
+  <rect x="278" y="158" width="280" height="60" rx="10" fill="#0d1b2e" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="278" y="158" width="4" height="60" rx="2" fill="#38bdf8"/>
+  <text x="294" y="181" fill="#e2e8f0" font-size="13" font-weight="700" class="sans">Full-Stack Web Apps</text>
+  <text x="294" y="202" fill="#94a3b8" font-size="11" class="sans">React • Next.js • TypeScript • Tailwind</text>
+
+  <!-- Pillar 4 -->
+  <rect x="574" y="158" width="280" height="60" rx="10" fill="#0d1b2e" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="574" y="158" width="4" height="60" rx="2" fill="#3b82f6"/>
+  <text x="590" y="181" fill="#e2e8f0" font-size="13" font-weight="700" class="sans">AI Tooling &amp; Workflows</text>
+  <text x="590" y="202" fill="#94a3b8" font-size="11" class="sans">AI Chatbots • Toolboxes • Agentic Flows</text>
+</svg>
